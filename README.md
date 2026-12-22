@@ -29,7 +29,9 @@ Take a look at my pinned repositories to explore some of the websites and projec
 
 ### 🤝 Connect
 
-[LinkedIn](www.linkedin.com/in/
-suraj-gautam-
-) · [GitHub](https://github.com/surajgautamdev)
+### 🤝 Connect
 
+- **LinkedIn:** [Let's connect](www.linkedin.com/in/
+suraj-gautam-
+)
+- **Email:** [surajgautam.w1@gmail.com](mailto:surajgautam.w1@gmail.com)
