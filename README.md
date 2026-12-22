@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Suraj Gautam 👋
 
-<!--
-**surajgautamdev/surajgautamdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | SaaS & Web Design
 
-Here are some ideas to get you started:
+I build websites and web interfaces with a focus on clean design, responsive layouts, and better user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas and designs into working websites. Most of my work revolves around SaaS websites, landing pages, and frontend development.
+
+### 🛠️ Tech Stack
+
+**Frontend:** HTML, CSS, JavaScript
+
+**CMS:** WordPress, Elementor
+
+**Currently Learning:** React, Next.js, TypeScript
+
+**Tools:** Git, GitHub, VS Code
+
+### 🚀 What I'm Working On
+
+- Building modern SaaS websites and landing pages.
+- Improving my frontend development skills.
+- Exploring React and modern frontend workflows.
+- Learning to build better, more maintainable interfaces.
+
+### 📌 Explore My Work
+
+Take a look at my pinned repositories to explore some of the websites and projects I've worked on.
+
+### 🤝 Connect
+
+[LinkedIn](www.linkedin.com/in/
+suraj-gautam-
+) · [GitHub](https://github.com/surajgautamdev)
+
